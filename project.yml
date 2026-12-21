@@ -1,0 +1,22 @@
+name: PixelArena
+
+options:
+  bundleIdPrefix: com.pixelarena
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  PixelArena:
+    type: application
+    platform: iOS
+    sources:
+      - PixelArena
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pixelarena.game
+        PRODUCT_NAME: PIXEL ARENA
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
